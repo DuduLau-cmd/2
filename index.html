@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Jogadores de Futebol</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Formulário de Inscrição - Jogadores de Futebol</h1>
+
+  <form id="form-jogador">
+    <input type="text" id="nome" placeholder="Nome do jogador" required>
+    
+    <select id="posicao" required>
+      <option value="" disabled selected>Selecione a posição</option>
+      <option value="Goleiro">Goleiro</option>
+      <option value="Zagueiro">Zagueiro</option>
+      <option value="Lateral">Lateral</option>
+      <option value="Meio Campo">Meio Campo</option>
+      <option value="Atacante">Atacante</option>
+    </select>
+    
+    <input type="text" id="imagem" placeholder="URL da imagem" required>
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <hr>
+
+  <div id="jogadores">
+    <section id="Goleiro">
+      <h2>Goleiros</h2>
+      <div class="container-cards"></div>
+    </section>
+
+    <section id="Zagueiro">
+      <h2>Zagueiros</h2>
+      <div class="container-cards"></div>
+    </section>
+
+    <section id="Lateral">
+      <h2>Laterais</h2>
+      <div class="container-cards"></div>
+    </section>
+
+    <section id="Meio Campo">
+      <h2>Meio Campo</h2>
+      <div class="container-cards"></div>
+    </section>
+
+    <section id="Atacante">
+      <h2>Atacantes</h2>
+      <div class="container-cards"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
